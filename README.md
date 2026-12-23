@@ -28,18 +28,18 @@ These projects use data cleaning, exploratory analysis and visualisation to inve
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/obed-selassie/Fossil-Company-analysis">Fossil: Demand &amp; Inventory Analysis</a></td>
-      <td>Examines monthly sales and inventory performance across products and sales channels (2016–2021). Compares sell-in with sell-out, tracks demand and inventory changes, identifies seasonal sales patterns and highlights where supply is running ahead of customer demand. Includes recommendations for production and stock planning.</td>
+      <td><a href="https://github.com/obed-selassie/Fossil-Company-analysis">Fossil Demand &amp; Inventory Analysis</a></td>
+      <td>Examines monthly sales and inventory performance across products and sales channels (2016–2021). Compares sell-in with sell-out, tracks demand and inventory changes, identifies seasonal sales patterns and highlights where supply is running ahead of customer demand.</td>
       <td>Power BI, Excel</td>
     </tr>
     <tr>
       <td><a href="https://github.com/obed-selassie/Food-Waste-Analysis">Food Waste Analysis</a></td>
-      <td>Analyses 2025 food purchases, sales and waste. Compares waste across food categories and business types, and explores how overproduction, expiry, demand, weather, promotions, shelf life and storage conditions relate to waste, sales and stock-outs. Presents findings and practical ways to improve ordering and reduce waste.</td>
+      <td>Analyses 2025 food purchases, sales and waste. Compares waste across food categories and business types, and explores how overproduction, expiry, demand, weather, promotions, shelf life and storage conditions relate to waste, sales and stock-outs.</td>
       <td>Power BI, Excel</td>
     </tr>
     <tr>
       <td><a href="https://github.com/obed-selassie/US-Police-Shooting-Analysis">US Police Shooting Analysis</a></td>
-      <td>Explores recorded fatal police shooting incidents in the United States from 2015 to mid-2020. Examines changes over time and differences by state, city and demographic characteristics, as well as recorded incident circumstances. Includes descriptive analysis, interactive dashboards and recommendations related to accountability and prevention.</td>
+      <td>Explores recorded fatal police shooting incidents in the United States from 2015 to mid-2020. Examines changes over time and differences by state, city and demographic characteristics, as well as recorded incident circumstances. </td>
       <td>Excel, PivotTables, Dashboards</td>
     </tr>
   </tbody>
